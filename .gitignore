@@ -1,0 +1,16 @@
+node_modules
+.DS_Store
+
+# Source footage (1.8 GB) — too large for Git; keep locally only
+*.mp4
+*.mov
+*.wav
+
+# Render outputs (regenerate with `npm run render` / `npm run stills`)
+out/*
+renders/*
+!out/.gitkeep
+!renders/.gitkeep
+
+# Previous source videos kept locally
+archive/

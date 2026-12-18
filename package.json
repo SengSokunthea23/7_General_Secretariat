@@ -1,0 +1,38 @@
+{
+  "name": "gs-broll-edit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion project — GS (អគ្គលេខាធិការដ្ឋាន) video, MOC Assembly 2026",
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render GS-Broll out/GS_Final.mp4 --video-bitrate=8800k --x264-preset=slow --concurrency=6 --timeout=180000",
+    "render:preview": "remotion render GS-Broll out/GS_Broll_Preview.mp4 --scale=0.5 --crf=28",
+    "stills": "node scripts/render-stills.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run typecheck && npm run lint && npm run format:check",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.549",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.0.0",
+    "globals": "^17.15.0",
+    "prettier": "3.10.2",
+    "typescript": "~6.0.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}
